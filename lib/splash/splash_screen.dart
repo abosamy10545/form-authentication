@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:task_form_authentication/screens/signup_screen.dart';
 import 'package:task_form_authentication/splash/signin_button.dart';
-
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
@@ -42,7 +42,12 @@ class SplashScreen extends StatelessWidget {
                   style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
                 ),
                 InkWell(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => SignupScreen()),
+                    );
+                  },
                   child: Text(
                     'Create new account',
                     style: TextStyle(
