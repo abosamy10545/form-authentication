@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:task_form_authentication/screens/forgetpassword_screen.dart';
 import 'package:task_form_authentication/screens/shared.dart';
 
 class SigninScreen extends StatefulWidget {
@@ -145,7 +146,14 @@ class _SigninScreenState extends State<SigninScreen> {
                     mainAxisAlignment: MainAxisAlignment.end,
                     children: [
                       InkWell(
-                        onTap: () {},
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => ForgetpasswordScreen(),
+                            ),
+                          );
+                        },
                         child: Text(
                           'Forgot password?',
                           style: TextStyle(
